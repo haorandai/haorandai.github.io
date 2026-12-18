@@ -94,30 +94,39 @@ const HOME_ABOUT = `
   <p><strong>Harry (Haoran) Dai</strong> is a PhD candidate in Computer Science at the Illinois Institute of Technology (expected 2027), advised by <a href="https://wangbinghui.net/">Professor Binghui Wang</a>, and a Research Scientist at <a href="https://quiver.ai/">QuiverAI</a>. He studies the security and efficiency of generative AI models. At QuiverAI, he works on SVG generation and builds agent harnesses. He is based in Chicago, Illinois.</p>
   <h3>Research Themes</h3>
   <ul class="home-themes">
-    <li><a class="theme-link" href="/publications/?topic=trustworthy"><strong>Trustworthy generative AI.</strong></a> Backdoor attacks on text-to-image and multimodal diffusion models, safety testing of text-to-image generators, and attacks that exploit test-time scaling in reasoning models.</li>
+    <li><a class="theme-link" href="/publications/?topic=trustworthy"><strong>Trustworthy generative AI.</strong></a> Backdoor attacks on diffusion models and multimodal LLMs, behavioral hijacking of video world models, safety testing of text-to-image generators, and test-time scaling attacks and jailbreak robustness in reasoning models.</li>
     <li><a class="theme-link" href="/publications/?topic=efficient"><strong>Efficient and stable inference.</strong></a> Attention sinks and activation outliers in transformers, and suppressing them to keep inference stable and robust to quantization.</li>
     <li><a class="theme-link" href="/publications/?topic=vector"><strong>Vector graphics generation.</strong></a> Benchmarks and reinforcement learning for vision-language models that generate, edit, and extract SVGs from text, sketches, and real-world images.</li>
   </ul>
   <div class="home-pubs-slot"></div>
   <h3>At QuiverAI</h3>
-  <p class="home-work-lead">Research Scientist since October 2025, working on SVG generation (inference optimization, post-training, data optimization, internal tooling) and agent harness development. Contributed to the Arrow model family:</p>
+  <p class="home-work-lead">Research Scientist since October 2025, working on SVG generation (inference optimization, post-training, data optimization, internal tooling) and agent harness development. Contributed to the Arrow model family and QuiverAI MCP:</p>
   <ul class="home-pubs home-work">
     <li><a class="hp-thumb" href="https://quiver.ai/blog/introducing-arrow-2-0" tabindex="-1" aria-hidden="true"><img src="/img/quiver/arrow-2.webp" alt="" loading="lazy" decoding="async"></a><div><a class="hp-title" href="https://quiver.ai/blog/introducing-arrow-2-0">Arrow 2 and Arrow 2 Telos</a><div class="hp-authors">Faster SVG generation with cleaner geometry and stronger composition, plus vectorization and SVG animation.</div><div class="hp-venue">QuiverAI · September 2026</div></div></li>
+    <li><a class="hp-thumb" href="https://quiver.ai/blog/introducing-quiverai-mcp" tabindex="-1" aria-hidden="true"><img src="/img/quiver/mcp.webp" alt="" loading="lazy" decoding="async"></a><div><a class="hp-title" href="https://quiver.ai/blog/introducing-quiverai-mcp">QuiverAI MCP</a><div class="hp-authors">A hosted MCP server, in beta, that lets agents generate SVGs, vectorize images, track tasks and fetch the finished artwork.</div><div class="hp-venue">QuiverAI · June 2026</div></div></li>
+    <li><a class="hp-thumb" href="https://quiver.ai/blog/introducing-arrow-1-1" tabindex="-1" aria-hidden="true"><img src="/img/quiver/arrow-1-1.webp" alt="" loading="lazy" decoding="async"></a><div><a class="hp-title" href="https://quiver.ai/blog/introducing-arrow-1-1">Arrow 1.1</a><div class="hp-authors">Better structure, detail and prompt following than Arrow 1.0, with text-to-SVG generation 33% cheaper and vectorization 50% cheaper.</div><div class="hp-venue">QuiverAI · April 2026</div></div></li>
     <li><a class="hp-thumb" href="https://quiver.ai/blog/announcing-our-seed-round" tabindex="-1" aria-hidden="true"><img src="/img/quiver/arrow-1.webp" alt="" loading="lazy" decoding="async"></a><div><a class="hp-title" href="https://quiver.ai/blog/announcing-our-seed-round">Arrow 1.0</a><div class="hp-authors">QuiverAI's first SVG generation model, released in public beta: illustrations, icons, logos and wordmarks as editable vectors.</div><div class="hp-venue">QuiverAI · February 2026</div></div></li>
   </ul>
   <h3>News</h3>
   <ul class="home-news">
+    <li><span class="news-date">Dec 2026</span><span><a href="https://haorandai.com/tides-paper/">TIDES: Test-time Inference Drift Exploitation via Scaling</a> accepted at ICLR 2027. See you in San Francisco!</span></li>
+    <li><span class="news-date">Dec 2026</span><span>Attended NeurIPS 2026 in Atlanta (Dec 9–13) and presented <a href="https://oasis-research.github.io/">Attention Sinks and Outliers in Attention Residuals</a> (OASIS). Great meeting new friends and learning so much!</span></li>
+    <li><span class="news-date">Dec 2026</span><span><a href="https://arxiv.org/abs/2612.04135">Behavioral Hijacking of World Models</a> released on arXiv.</span></li>
+    <li><span class="news-date">Nov 2026</span><span>Gave an invited talk at the University of Texas at San Antonio (UTSA) on generative AI and its security risks.</span></li>
+    <li><span class="news-date">Oct 2026</span><span><a href="https://arxiv.org/abs/2610.24058">Under the Skin: Backdoor Infection in Multimodal Large Language Models</a> released on arXiv.</span></li>
     <li><span class="news-date">Sep 2026</span><span><a href="https://oasis-research.github.io/">Attention Sinks and Outliers in Attention Residuals</a> (OASIS) accepted at NeurIPS 2026.</span></li>
     <li><span class="news-date">Sep 2026</span><span>Contributed to QuiverAI's Arrow model family: <a href="https://quiver.ai/blog/introducing-arrow-2-0">Arrow 2 and Arrow 2 Telos</a> launched.</span></li>
     <li><span class="news-date">Sep 2026</span><span>Reviewing for ICLR 2027.</span></li>
     <li><span class="news-date">Aug 2026</span><span><a href="https://haorandai.com/vectorgym/">VectorGym: A Multi-Task Benchmark for SVG Code Generation, Sketching and Editing</a> accepted at EMNLP 2026.</span></li>
     <li><span class="news-date">Aug 2026</span><span><a href="https://openreview.net/forum?id=0PofruEAiM">CRAFT: Reinforcement Learning from What Models Think, Not What They Say</a> selected as a spotlight at Efficient Reasoning @ COLM 2026.</span></li>
-    <li><span class="news-date">Aug 2026</span><span><a href="https://oasis-research.github.io/">Attention Sinks and Outliers in Attention Residuals</a> (OASIS) selected as a spotlight at Efficient Reasoning @ COLM 2026.</span></li>
-    <li><span class="news-date">Apr 2026</span><span><a href="https://haorandai.com/tides-paper/">TIDES: Test-time Inference Drift Exploitation via Scaling</a> selected as a spotlight at ES-Reasoning @ ICLR 2026.</span></li>
   </ul>
   <details class="home-news-more">
     <summary>More news</summary>
     <ul class="home-news">
+      <li><span class="news-date">Aug 2026</span><span><a href="https://oasis-research.github.io/">Attention Sinks and Outliers in Attention Residuals</a> (OASIS) selected as a spotlight at Efficient Reasoning @ COLM 2026.</span></li>
+      <li><span class="news-date">Jun 2026</span><span><a href="https://quiver.ai/blog/introducing-quiverai-mcp">QuiverAI MCP</a>, a hosted MCP server that brings QuiverAI's SVG generation into agent workflows, launched in beta.</span></li>
+      <li><span class="news-date">Apr 2026</span><span><a href="https://haorandai.com/tides-paper/">TIDES: Test-time Inference Drift Exploitation via Scaling</a> selected as a spotlight at ES-Reasoning @ ICLR 2026.</span></li>
+      <li><span class="news-date">Apr 2026</span><span><a href="https://quiver.ai/blog/introducing-arrow-1-1">Arrow 1.1</a> launched, with better SVG quality and lower generation cost than Arrow 1.0.</span></li>
       <li><span class="news-date">Mar 2026</span><span>Began reviewing for IEEE Transactions on Dependable and Secure Computing (TDSC).</span></li>
       <li><span class="news-date">Mar 2026</span><span><a href="https://arxiv.org/abs/2603.06508">When One Modality Rules Them All: Backdoor Modality Collapse in Multimodal Diffusion Models</a> accepted at Principled Design for Trustworthy AI @ ICLR 2026.</span></li>
       <li><span class="news-date">Feb 2026</span><span><a href="https://quiver.ai/blog/announcing-our-seed-round">Arrow 1.0</a>, QuiverAI's first SVG generation model, launched in public beta.</span></li>

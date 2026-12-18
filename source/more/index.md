@@ -1,6 +1,6 @@
 ---
 title: Experience
-description: Experience and education of Harry (Haoran) Dai, Research Scientist at QuiverAI and CS PhD candidate at the Illinois Institute of Technology, plus reviewing service.
+description: Experience and education of Harry (Haoran) Dai, Research Scientist at QuiverAI and CS PhD candidate at the Illinois Institute of Technology, plus invited talks and reviewing service.
 date: 2026-06-09 12:00:00
 banner:
   banner_text: Experience and education
@@ -28,6 +28,10 @@ banner:
 <li><span class="cv-plain-role">Fall 2026</span><span class="cv-plain-text">Fundamentals of Web Development (ITMD 361)</span></li>
 <li><span class="cv-plain-role">Spring 2026</span><span class="cv-plain-text">Intro to Deep Learning (CS 495)</span></li>
 <li><span class="cv-plain-role">Fall 2024 – Fall 2025</span><span class="cv-plain-text">Introduction to Machine Learning (CS 484), three semesters (Fall 2024, Spring 2025, Fall 2025)</span></li>
+</ul>
+<h2>Invited Talks</h2>
+<ul class="cv-plain">
+<li><span class="cv-plain-role">Nov 2026</span><span class="cv-plain-text">University of Texas at San Antonio (UTSA): generative AI and its security risks</span></li>
 </ul>
 <h2>Service</h2>
 <ul class="cv-plain">

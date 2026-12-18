@@ -29,7 +29,7 @@ top_bars:
 # Hero banner text per page
 banner:
   index:
-    banner_title: '<span class="trm-hero-title">Trustworthy &amp; Efficient Generative&nbsp;AI.</span><span class="trm-hero-kw"><span>Backdoor Attacks</span><span>Reasoning &amp; Test-time Scaling</span><span>Attention Sinks &amp; Quantization</span><span>SVG Generation</span><span>Vision-Language Models</span><span>Agent Harnesses</span><span>Diffusion Models</span></span>'
+    banner_title: '<span class="trm-hero-title">Trustworthy &amp; Efficient Generative&nbsp;AI.</span><span class="trm-hero-kw"><span>Backdoor Attacks</span><span>Reasoning &amp; Test-time Scaling</span><span>Attention Sinks &amp; Quantization</span><span>SVG Generation</span><span>Vision-Language Models</span><span>Agent Harnesses</span><span>Diffusion &amp; World Models</span></span>'
     banner_text: Hi, I'm Harry (Haoran) Dai!
   archive:
     banner_title: The Archive.
@@ -90,7 +90,7 @@ footer:
   copyright_year:
   live_time:
     enable: false
-  custom_text: '© 2026 Harry (Haoran) Dai'
+  custom_text: '© {year} Harry (Haoran) Dai'
 
 # Site search off: three pages don't need it
 search:
