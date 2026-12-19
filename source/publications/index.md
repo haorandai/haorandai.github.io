@@ -14,7 +14,7 @@ banner:
 <a class="pub-thumb" href="https://arxiv.org/abs/2612.04135" aria-hidden="true" tabindex="-1"><img src="/img/pubs/world-model-hijack.webp" alt="" loading="eager" fetchpriority="high" decoding="async"><span class="pub-badge">arXiv 2026</span></a>
 <div class="pub-body">
 <div class="pub-title"><a href="https://arxiv.org/abs/2612.04135">Behavioral Hijacking of World Models</a></div>
-<div class="pub-meta">Shaoyang Zhang, <a class="pub-me" href="/">Haoran Dai</a>, Zhixin Liu, Boming Zhang, <a href="https://wangbinghui.net/">Binghui Wang</a>, Nuno Vasconcelos, <a href="https://www.luor.org/">Haozheng Luo</a>, Xingyi Yang, Yijiang Li</div>
+<div class="pub-meta">Shaoyang Zhang, <a class="pub-me" href="/">Haoran Dai</a>, Zhixin Liu, Boming Zhang, Binghui Wang, Nuno Vasconcelos, Haozheng Luo, Xingyi Yang, Yijiang Li</div>
 <div class="pub-venue">arXiv preprint, 2026</div>
 <div class="pub-links"><a href="https://arxiv.org/abs/2612.04135">Paper</a></div>
 <div class="pub-tldr">An imperceptible perturbation to the initial observation makes a video world model generate an attacker-chosen behavior, with the model weights and the instruction or action sequence unchanged.</div>
@@ -36,7 +36,7 @@ banner:
 <a class="pub-thumb" href="https://arxiv.org/abs/2610.24058" aria-hidden="true" tabindex="-1"><img src="/img/pubs/under-the-skin.webp" alt="" loading="lazy" decoding="async"><span class="pub-badge">arXiv 2026</span></a>
 <div class="pub-body">
 <div class="pub-title"><a href="https://arxiv.org/abs/2610.24058">Under the Skin: Backdoor Infection in Multimodal Large Language Models</a></div>
-<div class="pub-meta">Jiawen Wang, Ruo Yang, <a class="pub-me" href="/">Haoran Dai</a>, <a href="https://wangbinghui.net/">Binghui Wang</a>, Ning Luo</div>
+<div class="pub-meta">Jiawen Wang, Ruo Yang, <a class="pub-me" href="/">Haoran Dai</a>, Binghui Wang, Ning Luo</div>
 <div class="pub-venue">arXiv preprint, 2026</div>
 <div class="pub-links"><a href="https://arxiv.org/abs/2610.24058">Paper</a></div>
 <div class="pub-tldr">Studies cross-modal backdoor infection: a trigger in an unpoisoned modality activates a backdoor previously implanted in another modality, without changing the model.</div>
@@ -56,8 +56,8 @@ banner:
 <a class="pub-thumb" href="https://oasis-research.github.io/" aria-hidden="true" tabindex="-1"><img src="/img/pubs/oasis.webp" alt="" loading="lazy" decoding="async"><span class="pub-badge">NeurIPS 2026</span></a>
 <div class="pub-body">
 <div class="pub-title"><a href="https://oasis-research.github.io/">Attention Sinks and Outliers in Attention Residuals</a></div>
-<div class="pub-meta"><a href="https://www.luor.org/">Haozheng Luo</a>*, <a class="pub-me" href="/">Haoran Dai</a>*, Ching-Yuen Huang*, Shaoyang Zhang, Xi Chen, Eric Hanchen Jiang, Yijiang Li, Chenghao Qiu, Chenwei Xu, Zhenyu Pan, Haotian Zhang, <a href="https://wangbinghui.net/">Binghui Wang</a>, Yan Chen</div>
-<div class="pub-venue">NeurIPS 2026 (poster) · Spotlight at Efficient Reasoning @ COLM 2026</div>
+<div class="pub-meta">Haozheng Luo*, <a class="pub-me" href="/">Haoran Dai</a>*, Ching-Yuen Huang*, Shaoyang Zhang, Xi Chen, Eric Hanchen Jiang, Yijiang Li, Chenghao Qiu, Chenwei Xu, Zhenyu Pan, Haotian Zhang, Binghui Wang, Yan Chen</div>
+<div class="pub-venue">NeurIPS 2026</div>
 <div class="pub-links"><a href="https://openreview.net/forum?id=yjVSLVS0Dh">Paper</a> <a href="https://arxiv.org/abs/2605.17887">arXiv</a> <a href="https://oasis-research.github.io/">Project</a> <a href="https://github.com/robinzixuan/OASIS">Code</a> <a href="https://www.youtube.com/watch?v=a2G92VRmU5U">Video</a></div>
 <div class="pub-tldr">OASIS suppresses attention sinks and activation outliers in attention-residual transformers, improving inference stability and quantization robustness.</div>
 <details class="pub-abstract"><summary>Abstract</summary><p>We propose OASIS, an outlier- and sink-aware method that stabilizes dual-normalized attention-residual architectures through explicit null routing and token-to-depth null coupling. AttnResidual introduces an additional depth-wise normalization channel that improves inter-layer routing flexibility but can also amplify attention sinks, activation outliers, and low-bit quantization error. OASIS builds on explicit Softmax1-based null routes at both the token and depth levels and uses token-level null evidence to downweight depth branches exhibiting stronger null behavior. Theoretically, we characterize a conditional mechanism for sink-like attention concentration under dual normalization, offering insight into the low-bit sensitivity observed in AttnResidual. Experimentally, we compare OASIS against five baselines on three language-model backbones and multiple language-modeling, reasoning, and long-context benchmarks and observe consistent improvements in both attention sink mitigation and post-quantization performance. Notably, relative to Vanilla AttnResidual, OASIS reduces maximum infinity norm by 81.75% and average kurtosis by 95.90%, lowers W8A8 perplexity by 82.00%, and improves W4A4 GSM8K Pass@1 by 42.11% on average across LLaMA-3.2-1B, Qwen3-0.6B, and Phi-4.</p></details>
@@ -76,7 +76,7 @@ banner:
 <a class="pub-thumb" href="https://openreview.net/forum?id=0PofruEAiM" aria-hidden="true" tabindex="-1"><img src="/img/pubs/craft.webp" alt="" loading="lazy" decoding="async"><span class="pub-badge">Efficient Reasoning @ COLM 2026</span></a>
 <div class="pub-body">
 <div class="pub-title"><a href="https://openreview.net/forum?id=0PofruEAiM">CRAFT: Reinforcement Learning from What Models Think, Not What They Say</a></div>
-<div class="pub-meta"><a href="https://www.luor.org/">Haozheng Luo</a>*, Yimin Wang*, <a class="pub-me" href="/">Haoran Dai</a>, Jiahao Yu, <a href="https://wangbinghui.net/">Binghui Wang</a>, Yan Chen</div>
+<div class="pub-meta">Haozheng Luo*, Yimin Wang*, <a class="pub-me" href="/">Haoran Dai</a>, Jiahao Yu, Binghui Wang, Yan Chen</div>
 <div class="pub-venue">Efficient Reasoning @ COLM 2026 (spotlight)</div>
 <div class="pub-links"><a href="https://openreview.net/forum?id=0PofruEAiM">Paper</a></div>
 <div class="pub-tldr">Combines contrastive representation learning with reinforcement learning over hidden states to align reasoning traces and final responses for jailbreak robustness.</div>
@@ -95,19 +95,18 @@ banner:
 <a class="pub-thumb" href="https://haorandai.com/tides-paper/" aria-hidden="true" tabindex="-1"><img src="/img/pubs/tides.webp" alt="" loading="lazy" decoding="async"><span class="pub-badge">ICLR 2027</span></a>
 <div class="pub-body">
 <div class="pub-title"><a href="https://haorandai.com/tides-paper/">TIDES: Test-time Inference Drift Exploitation via Scaling</a></div>
-<div class="pub-meta"><a class="pub-me" href="/">Haoran Dai</a>*, <a href="https://www.luor.org/">Haozheng Luo</a>*, Haotian Zhang, Meng Lin, Yan Chen, <a href="https://wangbinghui.net/">Binghui Wang</a></div>
-<div class="pub-venue">ICLR 2027 · Spotlight at ES-Reasoning @ ICLR 2026</div>
+<div class="pub-meta"><a class="pub-me" href="/">Haoran Dai</a>*, Haozheng Luo*, Haotian Zhang, Meng Lin, Yan Chen, Binghui Wang</div>
+<div class="pub-venue">ICLR 2027</div>
 <div class="pub-links"><a href="https://iclr.cc/virtual/2026/10013309">Paper</a> <a href="https://haorandai.com/tides-paper/">Project</a></div>
 <div class="pub-tldr">A reasoning attack exposing a failure mode of test-time scaling: extending reasoning depth degrades accuracy rather than improving it.</div>
 <details class="pub-abstract"><summary>Abstract</summary><p>We propose TIDES, a reasoning-attacking method that exposes a previously unrecognized failure of test-time scaling: as reasoning traces lengthen, model performance degrades sharply rather than improves. Unlike prior attacks on large reasoning models (LRMs), TIDES exploits the intrinsic properties of test-time scaling laws to manipulate reasoning trace length, producing degradations that are inherently difficult to detect. Methodologically, we define Depth-Guided Latent Tracker (DLT), a depth-based tracker that injects microscopic steering vectors into intermediate reasoning traces stealthily and combines them with on-policy distillation to precisely position LRMs under test-time scaling. Theoretically, we model latent space as a depth-indexed dynamic process and prove that under test-time scaling, small bounded perturbations introduced at intermediate layers induce non-vanishing trajectory drift, explaining why DLT remains effective yet difficult to detect in large reasoning models. Empirically, we evaluate TIDES on multiple reasoning benchmarks using two strong reasoning models, DeepSeek-R1-Distill-Qwen-7B and DeepSeek-R1-Distill-Llama-8B, where it consistently outperforms state-of-the-art reasoning attack methods such as DecepChain and BadChain, delivering an average 30.3% improvement in attack performance over the baselines.</p></details>
-<details class="pub-bib"><summary>BibTeX</summary><div class="pub-bib-box"><button type="button" class="pub-bib-copy">Copy</button><pre><code>@inproceedings{dai2026tides,
+<details class="pub-bib"><summary>BibTeX</summary><div class="pub-bib-box"><button type="button" class="pub-bib-copy">Copy</button><pre><code>@inproceedings{dai2027tides,
   title     = {{TIDES}: Test-time Inference Drift Exploitation via Scaling},
   author    = {Haoran Dai and Haozheng Luo and Haotian Zhang and Meng Lin and
                Yan Chen and Binghui Wang},
-  booktitle = {The First Workshop on Efficient Spatial Reasoning},
-  year      = {2026},
-  url       = {https://openreview.net/forum?id=tXRUpMp7xO},
-  note      = {Accepted to ICLR 2027}
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://haorandai.com/tides-paper/}
 }</code></pre></div></details>
 </div>
 </div>
@@ -115,7 +114,7 @@ banner:
 <a class="pub-thumb" href="https://arxiv.org/abs/2603.06508" aria-hidden="true" tabindex="-1"><img src="/img/pubs/modality.webp" alt="" loading="lazy" decoding="async"><span class="pub-badge">Principled Design for Trustworthy AI @ ICLR 2026</span></a>
 <div class="pub-body">
 <div class="pub-title"><a href="https://arxiv.org/abs/2603.06508">When One Modality Rules Them All: Backdoor Modality Collapse in Multimodal Diffusion Models</a></div>
-<div class="pub-meta">Qitong Wang*, <a class="pub-me" href="/">Haoran Dai</a>*, Haotian Zhang, Christopher Rasmussen, <a href="https://wangbinghui.net/">Binghui Wang</a></div>
+<div class="pub-meta">Qitong Wang*, <a class="pub-me" href="/">Haoran Dai</a>*, Haotian Zhang, Christopher Rasmussen, Binghui Wang</div>
 <div class="pub-venue">Principled Design for Trustworthy AI @ ICLR 2026</div>
 <div class="pub-links"><a href="https://arxiv.org/abs/2603.06508">Paper</a></div>
 <div class="pub-tldr">Reveals "modality collapse" in multimodal diffusion backdoors: poisoning several modalities makes one dominate rather than reinforcing the attack.</div>
@@ -190,7 +189,7 @@ banner:
 <a class="pub-thumb" href="https://haorandai.com/practical-t2i-backdoors/" aria-hidden="true" tabindex="-1"><img src="/img/pubs/t2i-backdoor.webp" alt="" loading="lazy" decoding="async"><span class="pub-badge">arXiv 2025</span></a>
 <div class="pub-body">
 <div class="pub-title"><a href="https://haorandai.com/practical-t2i-backdoors/">Practical, Generalizable and Robust Backdoor Attacks on Text-to-Image Diffusion Models</a></div>
-<div class="pub-meta"><a class="pub-me" href="/">Haoran Dai</a>, Jiawen Wang, Ruo Yang, Manali Sharma, Zhonghao Liao, Yuan Hong, <a href="https://wangbinghui.net/">Binghui Wang</a></div>
+<div class="pub-meta"><a class="pub-me" href="/">Haoran Dai</a>, Jiawen Wang, Ruo Yang, Manali Sharma, Zhonghao Liao, Yuan Hong, Binghui Wang</div>
 <div class="pub-venue">arXiv preprint, 2025</div>
 <div class="pub-links"><a href="https://arxiv.org/abs/2508.01605">Paper</a> <a href="https://haorandai.com/practical-t2i-backdoors/">Project</a> <a href="https://github.com/haorandai/backdoorT2I">Code</a></div>
 <div class="pub-tldr">A backdoor attack on text-to-image diffusion models with natural, readable trigger prompts, evaluated on SD 1.4, SDXL and FLUX.1 and against several existing defenses.</div>
